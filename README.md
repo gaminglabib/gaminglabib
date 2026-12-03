@@ -55,6 +55,12 @@ I believe in learning by building, improving through experimentation, and turnin
 
 *Projects and features are subject to ongoing development.*
 
+## 3D CONTRIBUTION GRAPH
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gaminglabib/gaminglabib/output/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Toxic Digonto 3D Contribution Graph"/>
+</p>
+
 ## CONNECT WITH ME
 
 <img src="./connect.svg" width="100%" alt="Connect with Toxic Digonto"/>
