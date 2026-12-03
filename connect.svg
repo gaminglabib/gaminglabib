@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<title>Toxic Digonto - Connect With Me</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#08080e"/>
+    <stop offset="1" stop-color="#260912"/>
+  </linearGradient>
+  <linearGradient id="red">
+    <stop stop-color="#ff1744"/>
+    <stop offset="1" stop-color="#8b001f"/>
+  </linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="portrait"><rect x="700" y="45" width="430" height="430" rx="22"/></clipPath>
+</defs>
+<rect width="1200" height="520" rx="24" fill="url(#bg)"/>
+<text x="65" y="75" fill="#ff526f" font-family="Arial" font-size="14" letter-spacing="5">LET'S CONNECT</text>
+<text x="65" y="135" fill="#fff" font-family="Arial" font-size="42" font-weight="bold">BUILD SOMETHING</text>
+<text x="65" y="185" fill="#ff526f" font-family="Arial" font-size="42" font-weight="bold">EXTRAORDINARY.</text>
+<text x="65" y="225" fill="#b6a8b0" font-family="Arial" font-size="16">Ideas, collaborations and creative conversations.</text>
+
+<g font-family="Arial">
+  <rect x="65" y="275" width="540" height="62" rx="12" fill="#170d15" stroke="#572033"/>
+  <circle cx="100" cy="306" r="13" fill="#ff3158"/>
+  <text x="130" y="301" fill="#ff8296" font-size="12">GITHUB</text>
+  <text x="130" y="322" fill="#fff" font-size="17">github.com/gaminglabib</text>
+
+  <rect x="65" y="352" width="540" height="62" rx="12" fill="#170d15" stroke="#572033"/>
+  <circle cx="100" cy="383" r="13" fill="#ff3158"/>
+  <text x="130" y="378" fill="#ff8296" font-size="12">EMAIL</text>
+  <text x="130" y="399" fill="#fff" font-size="17">labibkhadija57@gmail.com</text>
+
+  <text x="65" y="462" fill="#a99ba2" font-size="13">INDEPENDENT DEVELOPER · PABNA, BANGLADESH</text>
+</g>
+
+<rect x="700" y="45" width="430" height="430" rx="22" fill="#250b17" stroke="#ff3158" stroke-width="2" filter="url(#glow)"/>
+<image href="assets/toxic-pointing.png" x="700" y="45" width="430" height="430" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
+<rect x="700" y="45" width="430" height="430" rx="22" fill="none" stroke="#ff526f" stroke-width="1.5"/>
+<text x="915" y="500" fill="#ff526f" font-family="Arial" font-size="12" text-anchor="middle" letter-spacing="4">TOXIC DIGONTO</text>
+<circle cx="1100" cy="65" r="5" fill="#ff3158">
+  <animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/>
+</circle>
+</svg>

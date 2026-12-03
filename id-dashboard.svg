@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<title>Toxic Digonto - Digital Identity Dashboard</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#08080e"/>
+    <stop offset="1" stop-color="#260912"/>
+  </linearGradient>
+  <linearGradient id="red">
+    <stop stop-color="#ff1744"/>
+    <stop offset="1" stop-color="#8b001f"/>
+  </linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>
+    .white{fill:#f7f3f5;font-family:Arial,sans-serif}
+    .muted{fill:#a99ba2;font-family:Arial,sans-serif}
+    .red{fill:#ff526f;font-family:Arial,sans-serif}
+    .panel{fill:#130d14;stroke:#572033;stroke-width:1.3}
+  </style>
+</defs>
+<rect width="1200" height="560" rx="24" fill="url(#bg)"/>
+<text x="55" y="60" class="red" font-size="14" letter-spacing="5">IDENTITY / 001</text>
+<text x="55" y="108" class="white" font-size="36" font-weight="bold">DEVELOPER CONTROL CENTER</text>
+<text x="55" y="137" class="muted" font-size="15">A snapshot of my digital identity and creative journey</text>
+
+<rect x="55" y="175" width="330" height="315" rx="18" class="panel"/>
+<circle cx="220" cy="270" r="69" fill="#310b19" stroke="#ff3158" stroke-width="2"/>
+<circle cx="220" cy="270" r="58" fill="none" stroke="#ff526f" stroke-dasharray="7 7">
+  <animateTransform attributeName="transform" type="rotate" from="0 220 270" to="360 220 270" dur="18s" repeatCount="indefinite"/>
+</circle>
+<text x="220" y="264" text-anchor="middle" class="white" font-size="21" font-weight="bold">TD</text>
+<text x="220" y="290" text-anchor="middle" class="red" font-size="12">ONLINE</text>
+<text x="220" y="374" text-anchor="middle" class="white" font-size="23" font-weight="bold">TOXIC DIGONTO</text>
+<text x="220" y="402" text-anchor="middle" class="muted" font-size="14">Developer &amp; AI Enthusiast</text>
+<text x="220" y="443" text-anchor="middle" class="red" font-size="14">PABNA, BANGLADESH</text>
+
+<rect x="415" y="175" width="730" height="135" rx="18" class="panel"/>
+<text x="445" y="215" class="red" font-size="13" letter-spacing="3">GITHUB IDENTITY</text>
+<text x="445" y="258" class="white" font-size="28" font-weight="bold">github.com/gaminglabib</text>
+<text x="445" y="285" class="muted" font-size="14">Independent Developer · Building ideas into digital experiences</text>
+
+<g>
+  <rect x="415" y="335" width="225" height="155" rx="16" class="panel"/>
+  <rect x="665" y="335" width="225" height="155" rx="16" class="panel"/>
+  <rect x="915" y="335" width="230" height="155" rx="16" class="panel"/>
+  <g class="muted" font-size="14">
+    <text x="440" y="375">FOCUS AREAS</text>
+    <text x="690" y="375">TECH STACK</text>
+    <text x="940" y="375">CREATIVE MODE</text>
+  </g>
+  <g class="white" font-size="28" font-weight="bold">
+    <text x="440" y="423">06+</text>
+    <text x="690" y="423">07+</text>
+    <text x="940" y="423">ACTIVE</text>
+  </g>
+  <g class="red" font-size="13">
+    <text x="440" y="458">Apps · AI · Web</text>
+    <text x="690" y="458">Languages &amp; Tools</text>
+    <text x="940" y="458">Learn · Build · Create</text>
+  </g>
+</g>
+<path d="M55 520 H1145" stroke="#692037" stroke-width="1"/>
+<text x="55" y="542" class="muted" font-size="12">TOXIC DIGONTO / DIGITAL PROFILE</text>
+<text x="1145" y="542" text-anchor="end" class="red" font-size="12">EST. IN CURIOSITY</text>
+<circle cx="1110" cy="62" r="5" fill="#ff3158" filter="url(#glow)">
+  <animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/>
+</circle>
+</svg>
